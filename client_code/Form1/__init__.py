@@ -9,7 +9,6 @@ class Form1(Form1Template):
 
     # Any code you write here will run before the form opens.
 
-  def button_1_click(self, **event_args):
-    my_message = 'You just clicked the button!'
-    alert(my_message)
-
+  def text_box_1_pressed_enter(self, **event_args):
+    my_message = self.text_box_1.text
+    alert('You typed: ' + my_message)
