@@ -11,5 +11,7 @@ class Form1(Form1Template):
 
 
   def button_1_click(self, **event_args):
-    name = self.text_box_1.text
-    alert("Hi " + name + "!")
+    my_message = self.text_box_1.text
+    alert("Hi " + my_message + "!")
+    self.text_box_1.text = ""
+    self.text_box_1.focus()
